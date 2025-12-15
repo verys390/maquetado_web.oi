@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+   
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="css/tablet.css" rel="stylesheet" media="screen and (max-width:800px)">
+    <link href="css/mobie.css" rel="stylesheet" media="screen and (max-width:480px)">
+   
+    <script src="js/prefixfree.min.js"></script>
+    <title>La k´onga</title>
+    <script src="../final/js/jquery.min.js"></script>
+</head>
+
+<body>  
+
+<div class="principal"> 
+
+<header id="encabezado">
+
+<h1>La'Konga</h1>
+<nav>
+    <ul>
+       <li><span lang="en"><a href="index.html">Home</a></span></li>
+       <li><a href="discografia.html">Discografía</a></li>
+       <li id="lista"><span lang="en"><a href="formulario.html">E-Tiket</a></span></li>
+       
+    </ul>   
+</nav>
+</header>
+
+<main>
+<section>
+    
+<h2><span lang="en">E-Tiket</span></h2>
+<form action="gracias.html" method="post" enctype="multipart/form-data">
+
+<div id="contenedor">
+   <!-- <form action="https://recursos.grodriguez.com.ar/FORM/" method="post" enctype="multipart/form-data">
+   -->
+<fieldset><legend>Registro de Usuario</legend>
+<div>
+        <span>*Email</span>
+        <input type="email" name="email" autofocus required placeholder="Email"
+               autocomplete="off">
+</div>
+<div>
+        <span>*Contraseña</span>
+        <input type="password" name="clave" required placeholder="clave"
+                 autocomplete="off">
+</div>
+</fieldset>
+
+<fieldset><legend>Datos Personales</legend>
+    <div>            
+        <span>*Nombres</span>
+        <input type="text" name="nombre"  required placeholder="Nombres"
+               autocomplete="off">
+    </div>
+    <div>
+        <span>*Apellidos</span>
+        <input type="text" name="apellido" required placeholder="Apellidos"
+                autocomplete="off">
+    </div>
+    <div>
+        <span>Edad</span>
+        <input type="number" name="edad" min="18" max="99" placeholder="Edad"
+                autocomplete="off">
+    </div>
+    <div>
+        <span>Género: </span>
+        <label>Masculino
+            <input name="sexo" type="radio" value="hombre" required> 
+        </label>
+        <label>Femenino	
+            <input name="sexo" type="radio" value="mujer" required> 
+        </label>
+    </div>
+    <div>
+        <span>*Telefono</span>
+        <input type="tel" name="telefono" required placeholder="Telefono"
+                autocomplete="off">
+    </div>
+    <div>
+        <span class="dni">Adjuntar DNI</span>
+        <input type="file" name="archivo" accept="image/jpg , image/png">
+    </div>
+</fieldset>
+<fieldset>
+    <div class="multiple">
+        <span>Como te gusta escuchar tu banda favorita? </span>
+        <label for="sp">Spotify</label>
+        <input id="sp" type="checkbox" name="spotify" value="Spotify">
+        <label for="ytu">YouTube</label>
+        <input id="ytu" type="checkbox" name="youtube" value="YouTube">
+        <label for="w">Web</label>
+        <input id="w" type="checkbox" name="web" value="Web">
+        <label for="sc">SoundCloud</label>
+        <input id="sc" type="checkbox" name="soundcloud" value="SoundCloud">
+        <label for="rs">Recital</label>
+        <input id="rs" type="checkbox" name="recital" value="Recital">
+    </div>
+</fieldset>
+        
+<fieldset><legend>Entradas</legend>
+    <div>
+        <span>Recital Movistar Arena</span>
+               <select name="recital">
+                <option value="seleccionar" >Seleccionar una opción</option>
+                <option value="fecha1">02/08/2024 21:00hs </option>
+                <option value="fecha2">03/08/2024 21:00hs</option>
+                <option value="fecha3">09/08/2024 21:00hs</option>
+                <option value="fecha4">10/08/2024 21:00hs</option>
+                <option value="fecha5">23/08/2024 21:00hs</option>
+                <option value="fecha6">24/08/2024 21:00hs</option>
+               </select>
+    </div> 
+               
+    <div>
+        <span>Cantidad de Entradas</span>
+          <select name="Entradas">
+           <option value="numero" >Seleccionar una opción</option>
+           <option value="una">1 </option>
+           <option value="dos">2</option>
+           <option value="tres">3</option>
+           <option value="cuatro">4</option>
+           
+          </select>
+    </div> 
+</fieldset>                             
+   
+    <div class="acepto">
+		<label for="acepto">Acepto los términos y condiciones</label>
+		<input id="acepto" type="checkbox" name="aceptos" value="si" checked >
+	</div>
+    
+    <div>
+        <input type="submit" id="enviar" value="Enviar">
+    </div>
+</div>
+</form>
+</section>
+</main>
+
+
+
+<footer>
+    <h2 id="Creadopor">Creado por</h2>
+    
+    <ul id="footer">
+        <li>Autor: Gallego Verónica</li>
+        <li>Materia: Maquetado y Desarrollo Web</li>
+        <li>Docente: Mabel García</li>
+        <li>Entrega: 1° Cuatrimestre de Escuela Da Vinci 2024</li>
+      
+    </ul>
+    <ul id="redes">
+		<li id="fb"><a href="#">Facebook</a></li>
+        <li id="ig"><a href="#">Instagram</a></li>
+		<li id="tw"><a href="#">Twitter</a></li>
+		<li id="yt"><a href="#">YouTube</a></li>
+	</ul>
+
+ <details>
+    <summary><span> &copy;Copyright Gallego Veronica </span></summary>
+    <div>
+        <p>Todos los derechos reservados. 2024 La k´onga</p>
+    </div>
+
+</details>
+    
+</footer>
+</div>
+</body>
+</html>
+

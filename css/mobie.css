@@ -1,0 +1,210 @@
+body{    
+    background-image:url(../imagenes/logolakongatablet.jpg);
+    font-size: 12px;
+ 
+    
+    
+}
+.principal{            
+    width: 460px;    
+    padding: 10px;
+}
+h1{
+    background-image: url(../imagenes/logohedermobie.jpg);
+    height: 140px;
+	width: 450px;	    
+    box-shadow:0px 0px 7px #fad87b ;
+}
+h2,h3{
+	font-size: 20px;
+	margin-top: 5px;
+	letter-spacing: 1px;
+	text-shadow: 1px 1px 2px #323130;
+}
+#foto{
+	box-shadow: 0px 0px 10px #e3b958;
+    
+    }
+p{
+    font-size: 12px;
+    line-height: 14px
+    }
+#columna1, #columna2, #columna3, #columna4{
+    width: 400px;  
+    column-count: unset;
+    column-fill: auto;
+    margin: 10px;
+    padding: 10px;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    box-shadow: 0px 0px 10px #a09f9a ;
+    }
+section h2{
+    box-shadow: 0px 0px 10px #fad87b ;
+    }
+nav{
+    font-size: 12px;
+    width: 440px;
+    height: 40px; 
+    }
+nav ul li{
+    padding:5px;
+    width: 80px;
+    margin-left: 6px;        
+    }
+#lista{     
+    margin-bottom: 5px;     
+    }
+#absoluto{
+    padding-left: 2px;
+    top: 25px;
+   }
+#absoluto li {
+    padding:3px;
+    width: 80px;
+   }
+#absoluto li a { 
+    padding: 12px;
+    }
+h3{
+     margin-top: 12px;	
+    }  
+article{
+        padding-top: 2px;
+        padding-bottom: 10px;
+        margin: 10px;               
+    }
+figure, ol{
+    width: 150px;
+    height: 180px;
+    margin: 5px;
+    padding: 5px;
+    margin-left: 50px; 
+    margin-bottom: 50px;                 
+    }
+iframe{
+     width: 380px;
+     height: 80px;
+     margin-left:20px;
+     padding: 5px
+}
+figure img{
+     margin-top: 5px;
+    }
+figure, iframe{
+        box-shadow: 0px 0px 10px  #242423;
+    }
+ol{     margin-left: 50px;        
+        text-shadow: 1px 1px 10px #e3b958;
+        font-size: 10px;
+        padding-top: 0px; 
+          
+}
+ol, #culpable{
+    padding-bottom: 30px;
+}
+figcaption{
+    font-size: 10px;
+ }
+form{
+     width: 400px;
+}
+fieldset div span{
+	width: 200px;
+	padding: 10px;
+	font-size: 14px;
+    
+}
+option{
+	padding: 10px;
+}
+input{
+	width: 200px;
+	margin-left: 20px;
+	padding: 10px;
+}
+fieldset{
+	border: solid 2px #e3b958 ;
+	padding: 10px;
+	margin-top: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+legend{
+	font-size: 16px;
+	width: 150px;
+	padding: 10px;	
+}
+.contenedor{
+	margin: auto; 
+    width: 400px;
+}
+label{
+	width:250px;
+	margin-left: 10px;
+	padding: 10px;
+    font-size: 14px;
+}
+
+#acepto{
+	width:400px;
+    
+}
+.acepto label{
+	width:200px;
+	padding:0; 
+	display:inline-block;
+	border: none;
+    margin-top: 10px;
+}
+#enviar{
+	
+	margin-left: 75px;
+	margin-right: 75px;
+	margin-top: 15px;
+}
+#entradas{	
+    background-image: url(../imagenes/entradamobie.jpg);
+    height: 169px;
+	width: 300px; 
+    border: outset 3px #f5cf89;	
+	margin-top: 10px;
+    font-size: 40px;
+}
+footer,h2{
+	margin-top: 20px;
+}
+#footer,details{   
+    font-size: 16px;
+}
+#redes{ 
+	margin: 0 0 20px 0; 
+	padding: 20px; 
+	
+}
+#redes li{
+	display: inline-block;
+}
+
+#redes li a{
+	display: inline-block;
+	background: url(../imagenes/spritetablet.png);
+	width: 24px;
+	height: 24px;
+	font-size:0px;
+}
+
+#redes #fb a:hover{background-position: 0 -24px;}
+
+#redes #ig a{background-position: -24px 0;} 
+
+#redes #ig a:hover{background-position: -24px -24px;}
+
+#redes #tw a{background-position: -48px 0;} 
+
+#redes #tw a:hover{background-position: -48px  -24px;}
+
+#redes #yt a{background-position: -72px 0;} 
+
+#redes #yt a:hover{background-position: -72px  -24px;}
